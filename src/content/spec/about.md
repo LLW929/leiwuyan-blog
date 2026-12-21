@@ -1,27 +1,30 @@
-# 关于我 / About Me
+# 关于我
 
-你好！我是 **夏叶** ，一个在数字世界中默默无闻的一片叶子。
+你好！我是 **雷煜祺**（网名 **Leiwuyan**），四川幼儿师范高等专科学校「智能产品开发与应用」2501 班的学生。
 
-## 🛠️ 关于本站
+平时主要折腾三件事：**让单片机跑起来、把想法建模出来、用 AI 工具把活干快一点**。
 
-这个网站使用 **Astro** 框架构建，采用了 [Firefly](https://github.com/CuteLeaf/Firefly) 模板，Firefly 是基于 [Fuwari](https://github.com/saicaca/fuwari) 的二次开发。
+## 🛠️ 我在折腾什么
 
-**Firefly** 是一款基于 Astro 框架和 Fuwari 模板开发的清新美观且现代化个人博客主题模板，专为技术爱好者和内容创作者设计。该主题融合了现代 Web 技术栈，提供了丰富的功能模块和高度可定制的界面，让您能够轻松打造出专业且美观的个人博客网站。
+- **嵌入式**：51 单片机（AT89C52）、STM32、Keil、LCD1602、矩阵键盘这些老三样，加上传感器和电机的小项目
+- **三维建模**：3ds Max 建模、渲染与资产整理，给硬件项目做外壳和展示图
+- **AI 工具**：把大模型接进日常开发流程，写代码、查文档、做交付文档都试
+- **竞赛**：机械狗紧急救援等赛项，边比赛边补课
 
+## 📝 关于本站
 
-**🖥️在线预览： [Firefly - Demo site](https://firefly.cuteleaf.cn/)**
+这个博客用来记录上面这些东西的实操过程 —— 调通的、踩坑的、返工的，都写下来，当成自己的路标。
 
-**📝Firefly使用文档： [https://docs-firefly.cuteleaf.cn](https://docs-firefly.cuteleaf.cn/)**
+站点使用 **Astro** 构建，基于 [Firefly](https://github.com/CuteLeaf/Firefly) 主题（它又来自 [Fuwari](https://github.com/saicaca/fuwari)），部署在 Cloudflare Pages 上。
 
-**⭐Firefly开源地址：[https://github.com/CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly)** 
-
-**⭐Fuwari开源地址：[https://github.com/saicaca/fuwari](https://github.com/saicaca/fuwari)**
-
+::github{repo="LLW929/leiwuyan-blog"}
 ::github{repo="CuteLeaf/Firefly"}
 
-::github{repo="saicaca/fuwari"}
+## 📮 找我
+
+- GitHub：[LLW929](https://github.com/LLW929)
+- 留言板：[/guestbook/](/guestbook/)
 
 ---
 
-*感谢你的来访！希望在这里能找到对你有用的内容！*
-
+*感谢来访，希望这里的内容对你有用。*
