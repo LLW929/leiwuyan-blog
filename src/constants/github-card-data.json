@@ -5,10 +5,10 @@
 		"avatarUrl": "https://avatars.githubusercontent.com/u/43440669?v=4",
 		"license": "MIT"
 	},
-	"saicaca/fuwari": {
-		"description": "✨A static blog template built with Astro. ",
+	"llw929/leiwuyan-blog": {
+		"description": "Leiwuyan 的个人博客 · 嵌入式 / 3D 建模 / AI 工具",
 		"language": "Astro",
-		"avatarUrl": "https://avatars.githubusercontent.com/u/25200299?v=4",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/270824617?v=4",
 		"license": "MIT"
 	}
 }
