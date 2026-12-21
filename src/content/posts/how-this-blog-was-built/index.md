@@ -28,8 +28,6 @@ comment: true
 
 整个链路其实就是五步：拿开源项目 → 二次开发 → 推到自己仓库 → 接 Cloudflare Pages → 绑域名。
 
-![搭建个人博客的五个步骤](./images/blog-steps.webp)
-
 ### 1. 拿源码
 
 第一步就卡了。直接 `git clone` 反复失败，报 `early EOF`，换个网络重试也一样，几百 MB 的包传到一半就断。

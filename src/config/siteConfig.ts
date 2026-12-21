@@ -57,7 +57,7 @@ export const siteConfig: SiteConfig = {
 	// 站点关键词
 	keywords: [
 		"Leiwuyan",
-		"雷煜祺",
+		"yuqilei",
 		"嵌入式",
 		"单片机",
 		"STM32",
