@@ -1,6 +1,6 @@
 ---
 title: 学生党正版软件清单：不花冤枉钱，也不用破解版
-published: 2026-12-21 20:30:00
+published: 2026-12-21T20:30:00+08:00
 description: 3ds Max、JetBrains、GitHub、Office、Figma，这些正版对学生基本免费。附认证流程，以及我装破解版时踩到的坑。
 image: ./cover.webp
 tags: [软件, 学生认证, 正版, 工具]

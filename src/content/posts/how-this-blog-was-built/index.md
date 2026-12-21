@@ -1,6 +1,6 @@
 ---
 title: 这个博客是怎么搭起来的
-published: 2026-12-21 21:10:00
+published: 2026-12-21T21:10:00+08:00
 description: 从拉源码到 leiwuyan.top 上线，Astro + Firefly 主题 + Cloudflare Pages，附六个把我卡住的坑。
 image: ./cover.webp
 tags: [Astro, Cloudflare, 博客, 建站]
