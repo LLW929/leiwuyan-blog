@@ -30,5 +30,9 @@
   "src:content/posts/how-this-blog-was-built/cover.webp": "25375b22375d2f5080",
   "src:content/posts/free-software-for-students/cover.webp": "38285e3827624a347b",
   "src:content/posts/noel-particle-tree/cover.webp": "0c283422383a16414f",
-  "src:content/posts/audiobuddy-sound-monitor/cover.webp": "1622341e3348243956"
+  "src:content/posts/audiobuddy-sound-monitor/cover.webp": "1622341e3348243956",
+  "src:content/posts/noel-particle-tree/images/tree.webp": "28262e191b2415111b",
+  "src:content/posts/noel-particle-tree/images/heart.webp": "2b2b3521222b13111b",
+  "src:content/posts/noel-particle-tree/images/cloud.webp": "292a3220212a14121d",
+  "src:content/posts/audiobuddy-sound-monitor/images/panel.webp": "3c45463c454624272d"
 }
