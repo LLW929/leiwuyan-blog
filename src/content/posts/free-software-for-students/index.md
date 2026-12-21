@@ -18,8 +18,6 @@ comment: true
 
 ![正版软件学生优惠怎么申请](./images/student-discount.webp)
 
-*走完身份认证，正版授权和激活就都是免费的*
-
 ## Autodesk：3ds Max、AutoCAD、Maya
 
 我建模用 3ds Max，正版教育授权是直接在 [Autodesk 教育页面](https://www.autodesk.com/education/edu-software/overview)申请的。
