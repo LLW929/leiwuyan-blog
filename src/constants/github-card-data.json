@@ -5,10 +5,22 @@
 		"avatarUrl": "https://avatars.githubusercontent.com/u/43440669?v=4",
 		"license": "MIT"
 	},
+	"llw929/audiobuddy": {
+		"description": "声音哨兵 AudioBuddy — Windows 实时声音检测与监控工具：找出哪个程序/浏览器标签页正在出声，一键静音、关闭或结束进程（WASAPI + 浏览器扩展标签页级识别）",
+		"language": "Python",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/270824617?v=4",
+		"license": "MIT"
+	},
 	"llw929/leiwuyan-blog": {
 		"description": "Leiwuyan 的个人博客 · 嵌入式 / 3D 建模 / AI 工具",
 		"language": "Astro",
 		"avatarUrl": "https://avatars.githubusercontent.com/u/270824617?v=4",
 		"license": "MIT"
+	},
+	"llw929/xmas-particle-tree": {
+		"description": "雪夜粒子圣诞树 — 单文件零依赖的 3D 粒子圣诞树贺卡（Canvas 2D 自研投影 / 四形态 / MediaPipe 手势 / 留声机歌词）",
+		"language": "HTML",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/270824617?v=4",
+		"license": "NOASSERTION"
 	}
 }
