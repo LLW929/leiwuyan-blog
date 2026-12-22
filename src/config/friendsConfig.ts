@@ -24,30 +24,12 @@ export const friendsPageConfig: FriendsPageConfig = {
 // 新朋友的友链加在这里，按 weight 从大到小排序
 export const friendsConfig: FriendLink[] = [
 	{
-		title: "Firefly",
-		imgurl: "https://docs-firefly.cuteleaf.cn/logo.png",
-		desc: "本站使用的 Astro 博客主题，作者 CuteLeaf",
-		siteurl: "https://github.com/CuteLeaf/Firefly",
-		tags: ["Theme"],
+		title: "Liing DevShare",
+		imgurl: "https://blog.141415.xyz/assets/images/avatar.jpg",
+		desc: "liing6666 的技术分享与实战笔记",
+		siteurl: "https://blog.141415.xyz",
+		tags: ["技术"],
 		weight: 10,
-		enabled: true,
-	},
-	{
-		title: "Fuwari",
-		imgurl: "https://avatars.githubusercontent.com/u/183040767?v=4&s=640",
-		desc: "Firefly 的上游模板，作者 saicaca",
-		siteurl: "https://github.com/saicaca/fuwari",
-		tags: ["Theme"],
-		weight: 9,
-		enabled: true,
-	},
-	{
-		title: "Astro",
-		imgurl: "https://avatars.githubusercontent.com/u/44914786?v=4&s=640",
-		desc: "内容驱动型网站的 Web 框架",
-		siteurl: "https://astro.build",
-		tags: ["Framework"],
-		weight: 8,
 		enabled: true,
 	},
 ];
