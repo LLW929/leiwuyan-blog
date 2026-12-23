@@ -41,5 +41,8 @@
   "src:content/posts/llm-relay-site-recommend/images/llm-register.webp": "2d3031dadbdcd5d6d6",
   "src:content/posts/llm-relay-site-recommend/images/llm-home.webp": "e6eaede6e9ece1e7ed",
   "src:content/posts/llm-relay-site-recommend/images/hcn.webp": "f4f5f6f4f6f9f2f2f2",
-  "public:assets/images/avatar-leiwuyan.webp": "e9e7e6e9e7e6939393"
+  "public:assets/images/avatar-leiwuyan.webp": "e9e7e6e9e7e6939393",
+  "src:content/posts/stm32-dev-env-setup/cover.webp": "d9dad9e1e4e2dfe2e1",
+  "src:content/posts/stm32-dev-env-setup/images/keil-main.webp": "eeefedf7f9f6f4f8f5",
+  "src:content/posts/stm32-dev-env-setup/images/keil-build.webp": "eff0eff7f9f6f4f8f6"
 }
