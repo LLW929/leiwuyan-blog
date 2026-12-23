@@ -13,6 +13,8 @@ comment: true
 **配套资料（百度网盘）**：<https://pan.baidu.com/share/init?surl=U8YeJTkaVvdHOIf-lSMClw>
 **提取码**：`9ctb`
 
+完整图文教程（原版）在资料包里的 `stm32安装教程.docx`，安装前先打开看一遍。
+
 ## 第一步：解压资料
 
 首先下载给你们的文件夹，进行解压缩。建议解压到全英文路径，比如 `D:\STM32`。
