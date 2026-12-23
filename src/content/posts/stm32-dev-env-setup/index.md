@@ -1,7 +1,7 @@
 ---
 title: Keil5 STM32 安装教程
 published: 2026-12-23T21:40:00+08:00
-description: 川幼 STM32 培训配套安装教程：解压资料、安装 Keil5 MDK、离线安装 STM32F1 支持包，打开流水灯工程确认编译 0 错误 0 警告。附资料网盘下载。
+description: STM32 培训配套安装教程：解压资料、安装 Keil5 MDK、离线安装 STM32F1 支持包，打开流水灯工程确认编译 0 错误 0 警告。附资料网盘下载。
 image: ./cover.webp
 tags: [STM32, Keil, 嵌入式, 教程]
 category: 教程
