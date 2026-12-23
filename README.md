@@ -4,7 +4,7 @@
 
 - 线上地址：<https://leiwuyan.top>
 - 源码仓库：<https://github.com/LLW929/leiwuyan-blog>
-- 姊妹项目：[雪夜粒子圣诞树](https://520.leiwuyan.top/) · [AudioBuddy 声音哨兵](https://github.com/LLW929/AudioBuddy)
+- 姊妹项目：[雪夜粒子圣诞树](https://1222.leiwuyan.top/) · [AudioBuddy 声音哨兵](https://github.com/LLW929/AudioBuddy)
 
 ## 这个站是什么
 

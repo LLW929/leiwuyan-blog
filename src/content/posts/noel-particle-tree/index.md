@@ -10,7 +10,7 @@ pinned: false
 comment: true
 ---
 
-在线地址：**[520.leiwuyan.top](https://520.leiwuyan.top/)**（直接打开就能看，建议用电脑）
+在线地址：**[1222.leiwuyan.top](https://1222.leiwuyan.top/)**（直接打开就能看，建议用电脑）
 源码：**[LLW929/xmas-particle-tree](https://github.com/LLW929/xmas-particle-tree)**
 
 ::github{repo="LLW929/xmas-particle-tree"}
@@ -89,7 +89,7 @@ comment: true
 
 ## 部署
 
-这个项目不需要构建。Cloudflare Pages 连仓库，构建命令留空，输出目录填 `/`，绑上域名就完事。`520.leiwuyan.top` 就是这么挂上去的。
+这个项目不需要构建。Cloudflare Pages 连仓库，构建命令留空，输出目录填 `/`，绑上域名就完事。`1222.leiwuyan.top` 就是这么挂上去的。
 
 ## 顺带做的一个工具
 
